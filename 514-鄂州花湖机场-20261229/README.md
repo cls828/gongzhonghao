@@ -1,5 +1,7 @@
 # 514 · Earthlapse 与鄂州花湖机场
 
+[阅读公众号发布版](./公众号发布版.md)
+
 **[下载完整实验包（ZIP，约 28 MB）](./ezhou-514.zip?raw=true)**　｜　[九年对照图](./years.jpg)　｜　[27 景影像日期与编号](./dates.json)
 
 下载后先解压，双击 `鄂州九年.html` 即可拖动年份、对比左右两侧。想在 QGIS 里看原图，可以加载 `tif` 下的九张 GeoTIFF。复算请在解压后的文件夹里运行脚本，样本数据随 ZIP 提供。
@@ -27,6 +29,7 @@ Contains modified Copernicus Sentinel data 2018–2026.
 
 - https://github.com/supremeinferno/earthlapse （MIT 适用于程序）
 - https://earth-search.aws.element84.com/v1/ （遥感目录）
-- https://www.ezhou.gov.cn/zt/zdzt/hkcs/xmjz/202207/t20220717_486012.html （校飞与投运记录）
+- https://www.ezhou.gov.cn/zt/zdzt/hkcs/xmjz/202207/t20220717_486012.html （校飞与投运记录）
+
 
 ZIP 的 SHA-256 校验值为 `308a01bc4c031c57780692e437304e7b363f8e3af6f6213fab814ebf977b8095`。
